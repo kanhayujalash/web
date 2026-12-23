@@ -4,165 +4,352 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kanha Yujalash Pvt. Ltd. | Official Corporate Website</title>
-  <meta name="description" content="Kanha Yujalash Pvt. Ltd. — Corporate DSA & LSP headquartered in Dongargarh, Rajnandgaon, Chhattisgarh. Operating Kanha Kredit." />
+  <meta name="description" content="Official website of Kanha Yujalash Private Limited (UDYAM-CG-15-0041488). Explore leadership, products, careers, contact details, and Kanha Kredit Customer App." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
   <style>
     :root {
+      --navy: #0f172a;
+      --blue: #1e3a8a;
       --emerald: #064e3b;
-      --emerald-2: #047857;
       --gold: #eab308;
       --bg: #f8fafc;
       --card: #ffffff;
       --text: #0f172a;
       --muted: #475569;
-      --border: #cbd5e1;
+      --border: #e2e8f0;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: 'Segoe UI', system-ui, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.65;
     }
     header {
-      background: linear-gradient(90deg, var(--emerald), var(--emerald-2));
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: linear-gradient(90deg, var(--navy), var(--blue));
       color: #fff;
-      padding: 16px 20px;
       border-bottom: 3px solid var(--gold);
+      padding: 12px 18px;
+    }
+    .hdr-inner {
+      max-width: 1120px;
+      margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
       gap: 12px;
     }
-    .brand { font-weight: 800; font-size: 18px; letter-spacing: 0.3px; }
-    .sub { font-size: 12px; color: #d1fae5; }
-    nav a {
-      color: #fff;
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
       text-decoration: none;
-      margin-left: 16px;
-      font-size: 13.5px;
+      color: #fff;
+    }
+    .brand-wrap img {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 10px;
+      padding: 4px;
+    }
+    .brand-title { font-size: 18px; font-weight: 800; }
+    .brand-sub { font-size: 12px; color: #dbeafe; }
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-size: 14px;
       font-weight: 600;
     }
-    .wrap { max-width: 960px; margin: 28px auto; padding: 0 16px; }
-    .hero {
-      background: linear-gradient(135deg, var(--emerald), var(--emerald-2));
-      color: #fff;
-      border-radius: 16px;
-      padding: 28px 24px;
-      margin-bottom: 20px;
-    }
-    .badge {
-      display: inline-block;
+    .top-nav a { color: #e2e8f0; text-decoration: none; }
+    .top-nav a:hover { color: var(--gold); }
+    .btn-gold {
       background: var(--gold);
-      color: var(--emerald);
-      font-size: 11px;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 999px;
-      text-transform: uppercase;
-    }
-    .hero h1 { margin: 10px 0 8px; font-size: 28px; }
-    .hero p { margin: 0 0 16px; color: #d1fae5; max-width: 680px; }
-    .cta {
-      display: inline-block;
-      background: var(--gold);
-      color: var(--emerald);
-      text-decoration: none;
-      font-weight: 800;
-      padding: 11px 18px;
+      color: var(--navy) !important;
+      padding: 9px 15px;
       border-radius: 10px;
-      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
     }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-bottom: 20px;
-    }
+    .wrap { max-width: 1120px; margin: 24px auto; padding: 0 16px; }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
+    .pill {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--blue);
+      border: 1px solid #bfdbfe;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    h1 { margin: 12px 0 10px; font-size: 32px; line-height: 1.2; color: var(--navy); }
+    h2 { margin: 0 0 12px; font-size: 24px; color: var(--navy); }
+    h3 { margin: 0 0 6px; font-size: 18px; color: var(--blue); }
+    .muted { color: var(--muted); }
+    .hero-logo-box {
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+    }
+    .hero-logo-box img { max-width: 210px; width: 100%; height: auto; }
+    .menu-card { padding: 0; overflow: hidden; }
+    .menu-head { padding: 18px 22px; background: #f8fafc; border-bottom: 1px solid var(--border); font-weight: 800; font-size: 17px; }
+    .menu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 22px;
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+    }
+    .menu-row:last-child { border-bottom: 0; }
+    .menu-row:hover { background: #f1f5f9; }
+    .menu-row.app-link { background: #ecfdf5; color: var(--emerald); font-weight: 800; }
+    .chev { font-size: 24px; color: var(--muted); }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .box {
+      border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px;
+      background: #f8fafc;
     }
-    .card h2, .card h3 { margin: 0 0 8px; color: var(--emerald); }
-    .muted { color: var(--muted); font-size: 13.5px; }
+    .kpi { font-size: 26px; font-weight: 800; color: var(--blue); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn-outline {
+      border: 1px solid var(--navy);
+      color: var(--navy);
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+    summary { font-weight: 700; cursor: pointer; color: var(--navy); }
     footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 12.5px;
-      padding: 24px 16px 36px;
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 36px 18px;
+      margin-top: 32px;
+      border-top: 4px solid var(--gold);
     }
+    .ft-inner { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    footer a { color: #fde047; text-decoration: none; }
   </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Kanha Yujalash Private Limited",
+      "url": "https://kanhayujalash.in",
+      "logo": "https://kanhayujalash.in/assets/logo.png",
+      "sameAs": ["https://kanhakredit.com"],
+      "telephone": "+91-8109010056",
+      "email": "kanhayujalash@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No. 01, Ward No. 16",
+        "addressLocality": "Dongargarh",
+        "addressRegion": "Chhattisgarh",
+        "postalCode": "491445",
+        "addressCountry": "IN"
+      }
+    }
+  </script>
 </head>
 <body>
   <header>
-    <div>
-      <div class="brand">Kanha Yujalash Pvt. Ltd.</div>
-      <div class="sub">Incorporated Oct 5, 2026 • Udyam: UDYAM-CG-15-0041488</div>
+    <div class="hdr-inner">
+      <a class="brand-wrap" href="index.html">
+        <img src="assets/logo.png" alt="Kanha Yujalash Logo" />
+        <div>
+          <div class="brand-title">Kanha Yujalash Pvt. Ltd.</div>
+          <div class="brand-sub">UDYAM-CG-15-0041488 &bull; Incorporated Oct 5, 2026</div>
+        </div>
+      </a>
+      <nav class="top-nav">
+        <a href="about.html">About</a>
+        <a href="team.html">Team</a>
+        <a href="products.html">Products</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact Us</a>
+        <a class="btn-gold" href="https://kanhakredit.com/" rel="noopener">Kanha Kredit App</a>
+      </nav>
     </div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#leadership">Leadership</a>
-      <a href="#contact">Contact</a>
-      <a href="https://kanhakredit.com" target="_blank" rel="noopener noreferrer">Kanha Kredit</a>
-    </nav>
   </header>
 
   <main class="wrap">
-    <section class="hero">
-      <span class="badge">Corporate DSA &amp; LSP</span>
-      <h1>Digital Lending &amp; Financial Distribution</h1>
-      <p>
-        Kanha Yujalash Pvt. Ltd. operates the Kanha Kredit lending platform (kanhakredit.com),
-        connecting customers and business owners across Chhattisgarh with regulated lending partners.
-      </p>
-      <a class="cta" href="https://kanhakredit.com" target="_blank" rel="noopener noreferrer">Open Kanha Kredit App</a>
+    <section class="card hero">
+      <div>
+        <span class="pill">Corporate DSA &amp; LSP Platform</span>
+        <h1>Kanha Yujalash Private Limited</h1>
+        <p class="muted">
+          Structured credit distribution, digital onboarding, compliance-first operations, and partner support
+          across Dongargarh, Rajnandgaon, and Chhattisgarh. Customers can apply directly through our official
+          Customer App at <strong>kanhakredit.com</strong>.
+        </p>
+        <div class="actions">
+          <a class="btn-gold" href="https://kanhakredit.com/" rel="noopener">Open Kanha Kredit - Customer App</a>
+          <a class="btn-outline" href="about.html">Explore Company Profile</a>
+        </div>
+      </div>
+      <div class="hero-logo-box">
+        <img src="assets/logo.png" alt="Kanha Yujalash Private Limited Emblem" />
+        <div class="muted" style="font-size:12.5px;margin-top:10px;">Official Brand Mark</div>
+      </div>
     </section>
 
-    <section id="about" class="card" style="margin-bottom:20px;">
-      <h2>About the Company</h2>
+    <section class="card menu-card">
+      <div class="menu-head">Official Portal Directory</div>
+      <a class="menu-row" href="careers.html"><span>Careers</span><span class="chev">&rsaquo;</span></a>
+      <a class="menu-row" href="contact.html"><span>Contact Us</span><span class="chev">&rsaquo;</span></a>
+      <a class="menu-row" href="about.html"><span>About</span><span class="chev">&rsaquo;</span></a>
+      <a class="menu-row" href="team.html"><span>Team</span><span class="chev">&rsaquo;</span></a>
+      <a class="menu-row" href="products.html"><span>Kanha Yujalash Products</span><span class="chev">&rsaquo;</span></a>
+      <a class="menu-row app-link" href="https://kanhakredit.com/" rel="noopener">
+        <span>Kanha Kredit - Customer App</span>
+        <span class="chev">&rsaquo;</span>
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>At a Glance</h2>
+      <div class="grid-4">
+        <div class="box"><div class="kpi">Oct 5, 2026</div><div class="muted">Incorporation Date</div></div>
+        <div class="box"><div class="kpi">7 Leaders</div><div class="muted">Executive &amp; Functional Heads</div></div>
+        <div class="box"><div class="kpi">CG Focus</div><div class="muted">Dongargarh &amp; Rajnandgaon Hub</div></div>
+        <div class="box"><div class="kpi">100% Digital</div><div class="muted">Consent-First App Routing</div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Executive Leadership Overview</h2>
+      <p class="muted">Guided by a dedicated leadership team across strategy, finance, technology, operations, growth, compliance, and HR.</p>
+      <div class="grid-3">
+        <div class="box"><h3>Rajesh Kumar Dewangan</h3><div class="muted">CEO (Chief Executive Officer)</div></div>
+        <div class="box"><h3>Jagmohan Dewangan</h3><div class="muted">CFO &amp; Director</div></div>
+        <div class="box"><h3>Yuvraj Dewangan</h3><div class="muted">CTO &amp; Director</div></div>
+        <div class="box"><h3>Laxminarayan Sahu</h3><div class="muted">COO (Chief Operating Officer)</div></div>
+        <div class="box"><h3>Abhishek Kumar</h3><div class="muted">Head of Business &amp; Development</div></div>
+        <div class="box"><h3>Shubham Yadav</h3><div class="muted">Head of Admin &amp; Compliance</div></div>
+        <div class="box"><h3>Rajeshwari Dewangan</h3><div class="muted">Head of HR</div></div>
+      </div>
+      <div class="actions"><a class="btn-outline" href="team.html">View Full Leadership Page &rarr;</a></div>
+    </section>
+
+    <section class="card">
+      <h2>Products &amp; Customer App Integration</h2>
+      <div class="grid-3">
+        <div class="box">
+          <h3>Personal Loan Assistance</h3>
+          <p class="muted">Structured eligibility checks and partner routing for salaried and self-employed applicants.</p>
+        </div>
+        <div class="box">
+          <h3>Business &amp; MSME Credit</h3>
+          <p class="muted">Working capital and expansion support for shops, traders, and regional enterprises.</p>
+        </div>
+        <div class="box">
+          <h3>Kanha Kredit Customer App</h3>
+          <p class="muted">Live digital intake, document readiness, and status tracking at <a href="https://kanhakredit.com/">kanhakredit.com</a>.</p>
+        </div>
+      </div>
+      <div class="actions"><a class="btn-gold" href="products.html">All Products &amp; Details</a></div>
+    </section>
+
+    <section class="card">
+      <h2>How Our Distribution Workflow Works</h2>
+      <div class="grid-4">
+        <div class="box"><h3>1. App Entry</h3><p class="muted">Customer starts on Kanha Kredit Customer App.</p></div>
+        <div class="box"><h3>2. Consent Log</h3><p class="muted">Explicit digital consent and basic profile capture.</p></div>
+        <div class="box"><h3>3. Ops Review</h3><p class="muted">Verification and partner matching by team.</p></div>
+        <div class="box"><h3>4. Resolution</h3><p class="muted">Transparent communication until closure.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Governance, Compliance &amp; Grievance Redressal</h2>
       <p class="muted">
-        Headquartered in Dongargarh, Rajnandgaon, Chhattisgarh, Kanha Yujalash Pvt. Ltd. focuses on
-        transparent referral distribution, operations coordination, and digital lending infrastructure.
+        Every inquiry is handled with clear disclosures, data minimization, and documented escalation paths.
+        For compliance or service grievances, write to <strong>kanhayujalash@gmail.com</strong> or call
+        <strong>8109010056</strong>.
       </p>
     </section>
 
-    <section id="leadership" class="grid">
-      <div class="card">
-        <h3>Rajesh Kumar Dewangan</h3>
-        <p class="muted">Director &amp; Managing Director (MD)</p>
-      </div>
-      <div class="card">
-        <h3>Yuvraj Dewangan</h3>
-        <p class="muted">Director &amp; Chief Executive Officer (CEO)</p>
-      </div>
-      <div class="card">
-        <h3>Jagmohan Dewangan</h3>
-        <p class="muted">Director &amp; Chief Financial Officer (CFO)</p>
-      </div>
-      <div class="card">
-        <h3>Laxminarayan Sahu</h3>
-        <p class="muted">Co-Founder &amp; Chief Operating Officer (COO)</p>
-      </div>
-      <div class="card">
-        <h3>Shubham Yadav</h3>
-        <p class="muted">Co-Founder &amp; Chief Technology Officer (CTO)</p>
-      </div>
-    </section>
-
-    <section id="contact" class="card">
-      <h2>Registered Office &amp; Contact</h2>
-      <p class="muted">
-        Shop No. 01, Ward No. 16, Dongargarh, Rajnandgaon, Chhattisgarh<br />
-        Email: kanhayujalash@gmail.com • Phone: 8109010056
-      </p>
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>Where do customers submit loan applications?</summary>
+        <p class="muted">All customer applications and tracking are routed through <strong>kanhakredit.com</strong> (Kanha Kredit - Customer App).</p>
+      </details>
+      <details>
+        <summary>Is Kanha Yujalash Pvt. Ltd. a direct bank or NBFC?</summary>
+        <p class="muted">Kanha Yujalash Private Limited operates as a corporate lending distribution and LSP/DSA organization supporting partner workflows.</p>
+      </details>
+      <details>
+        <summary>How can candidates apply for field or office roles?</summary>
+        <p class="muted">Visit the <a href="careers.html">Careers</a> page or email your resume to kanhayujalash@gmail.com.</p>
+      </details>
     </section>
   </main>
 
   <footer>
-    © 2026 Kanha Yujalash Pvt. Ltd. • Udyam: UDYAM-CG-15-0041488 • kanhayujalash.in
+    <div class="ft-inner">
+      <div>
+        <img src="assets/logo.png" alt="Logo" style="width:54px;background:#fff;border-radius:10px;padding:4px;" />
+        <p><strong>Kanha Yujalash Private Limited</strong><br />UDYAM-CG-15-0041488</p>
+      </div>
+      <div>
+        <strong>Pages</strong><br />
+        <a href="about.html">About</a><br />
+        <a href="team.html">Team</a><br />
+        <a href="products.html">Products</a><br />
+        <a href="careers.html">Careers</a><br />
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <strong>Customer App &amp; Desk</strong><br />
+        <a href="https://kanhakredit.com/">Kanha Kredit - Customer App</a><br />
+        Phone: 8109010056<br />
+        Email: kanhayujalash@gmail.com<br />
+        Shop No. 01, Ward No. 16, Dongargarh, CG
+      </div>
+    </div>
   </footer>
 </body>
 </html>
