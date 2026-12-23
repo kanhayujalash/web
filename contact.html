@@ -4,55 +4,536 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact Us | Kanha Yujalash Pvt. Ltd.</title>
-  <meta name="theme-color" content="#0b1736" />
+  <meta name="description" content="Contact Kanha Yujalash Private Limited (UDYAM-CG-15-0041488) — Corporate office in Dongargarh, Rajnandgaon, Chhattisgarh. Helpline: +91 81090 10056, Email: kanhayujalash@gmail.com." />
+  <meta name="keywords" content="Contact Kanha Yujalash, Kanha Yujalash Dongargarh Address, Rajnandgaon Office, Kanha Kredit Helpline, Grievance Redressal CG" />
+  <meta name="theme-color" content="#07132a" />
+  <meta property="og:title" content="Contact Us | Kanha Yujalash Pvt. Ltd." />
+  <meta property="og:description" content="Reach our corporate, customer support, JLG field, and grievance redressal desk in Dongargarh, Rajnandgaon, Chhattisgarh." />
+  <meta property="og:image" content="https://kanhayujalash.in/logo.png" />
+  <meta property="og:url" content="https://kanhayujalash.in/contact.html" />
+  <link rel="canonical" href="https://kanhayujalash.in/contact.html" />
   <link rel="icon" type="image/png" href="logo.png" />
   <style>
-    :root { --ink:#0b1736; --royal:#143a7b; --teal:#0f766e; --gold:#eab308; --bg:#eef2f7; --surface:#fff; --muted:#475569; --line:rgba(15,23,42,.11); }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:"Segoe UI",system-ui,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
-    header { position:sticky; top:0; z-index:50; background:rgba(11,23,54,.95); border-bottom:3px solid var(--gold); }
-    .hdr { max-width:1140px; margin:0 auto; padding:12px 18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; }
-    .brand { display:flex; align-items:center; gap:12px; color:#fff; text-decoration:none; }
-    .brand img { width:44px; height:44px; object-fit:contain; background:#fff; border-radius:10px; padding:4px; }
-    .brand strong { display:block; font-size:17px; }
-    .brand span { font-size:11.5px; color:#cbd5e1; }
-    nav { display:flex; flex-wrap:wrap; align-items:center; gap:16px; font-size:13.5px; font-weight:600; }
-    nav a { color:#e2e8f0; text-decoration:none; }
-    nav a:hover, nav a.active { color:var(--gold); }
-    .btn-gold { background:linear-gradient(135deg,#fde047,var(--gold)); color:var(--ink)!important; padding:9px 15px; border-radius:10px; font-weight:800; text-decoration:none; border:0; cursor:pointer; }
-    .wrap { max-width:1120px; margin:26px auto; padding:0 16px; }
-    .hero { background:linear-gradient(135deg,var(--ink),var(--royal) 62%,var(--teal)); color:#fff; border-radius:22px; padding:34px 28px; margin-bottom:20px; }
-    .card { background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:26px; }
-    label { display:block; font-weight:700; font-size:13px; margin:10px 0 4px; }
-    input,textarea { width:100%; padding:11px; border:1px solid #cbd5e1; border-radius:10px; font-family:inherit; }
-    footer { background:var(--ink); color:#cbd5e1; border-top:4px solid var(--gold); padding:28px 18px; margin-top:34px; text-align:center; font-size:13px; }
-    footer a { color:var(--gold); text-decoration:none; }
+    :root {
+      --navy: #07132a;
+      --royal: #143a7b;
+      --blue-mid: #1f56b5;
+      --blue-tint: #eff6ff;
+      --blue-line: #bfdbfe;
+      --gold: #f5b700;
+      --gold-bright: #ffd147;
+      --gold-deep: #c98f00;
+      --gold-soft: #fff8dc;
+      --bg: #f2f5fa;
+      --white: #ffffff;
+      --soft: #f8fafc;
+      --ink: #0b1736;
+      --muted: #475569;
+      --line: #dbe3ef;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-sm: 0 6px 18px rgba(7, 19, 42, 0.05);
+      --shadow-md: 0 14px 36px rgba(7, 19, 42, 0.11);
+      --shadow-lg: 0 22px 52px rgba(7, 19, 42, 0.18);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 8% 0%, rgba(31, 86, 181, 0.12), transparent 42%),
+        radial-gradient(circle at 92% 8%, rgba(245, 183, 0, 0.14), transparent 38%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(12px);
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 6px 20px rgba(7, 19, 42, 0.08);
+    }
+    .hdr-inner {
+      max-width: 1160px; margin: 0 auto; padding: 11px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--navy); }
+    .brand img {
+      height: 44px; width: auto; object-fit: contain;
+      background: var(--gold); border-radius: 12px; padding: 4px 8px;
+      box-shadow: 0 4px 10px rgba(245, 183, 0, 0.28);
+    }
+    .brand-name { display: block; font-size: 16.5px; font-weight: 800; }
+    .brand-sub { display: block; font-size: 11px; font-weight: 600; color: var(--muted); }
+    .desktop-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; font-size: 13.5px; font-weight: 700; }
+    .desktop-nav a { color: var(--navy); text-decoration: none; transition: color 0.16s ease; }
+    .desktop-nav a:hover, .desktop-nav a.active { color: var(--blue-mid); }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--navy) !important; padding: 11px 20px; border-radius: 9px;
+      font-weight: 800; font-size: 14px; text-decoration: none; border: 0; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      box-shadow: 0 8px 18px rgba(245, 183, 0, 0.28);
+      transition: transform 0.16s ease;
+    }
+    .btn-gold:hover { transform: translateY(-1px); }
+    .btn-blue {
+      background: linear-gradient(135deg, var(--blue-mid), var(--royal));
+      color: #fff !important; padding: 10px 18px; border-radius: 9px;
+      font-weight: 700; font-size: 13.5px; text-decoration: none;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    }
+    .btn-outline {
+      border: 2px solid var(--royal); color: var(--royal); background: #fff;
+      padding: 10px 18px; border-radius: 9px; font-weight: 700; font-size: 13.5px;
+      text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    }
+    .btn-outline:hover { background: var(--royal); color: #fff; }
+    .btn-white-outline {
+      border: 1.5px solid rgba(255, 255, 255, 0.65); color: #fff;
+      padding: 10px 20px; border-radius: 9px; font-weight: 700; font-size: 14px;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 7px;
+    }
+    .menu-toggle {
+      display: none; background: var(--navy); color: #fff; border: 0;
+      border-radius: 9px; padding: 9px 13px; font-size: 13.5px; font-weight: 700; cursor: pointer;
+    }
+    .mobile-drawer {
+      display: none; background: var(--white); border-top: 1px solid var(--line);
+      padding: 12px 18px 18px; box-shadow: 0 12px 24px rgba(7, 19, 42, 0.12);
+    }
+    .mobile-drawer a {
+      display: block; padding: 11px 4px; color: var(--navy); text-decoration: none;
+      font-weight: 700; border-bottom: 1px solid var(--line);
+    }
+    .mobile-drawer.open { display: block; }
+    @media (max-width: 900px) { .desktop-nav { display: none; } .menu-toggle { display: inline-flex; } }
+
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+    .band { margin: 24px 0; }
+
+    /* Hero */
+    .hero-shell {
+      background: var(--white); border-radius: var(--radius-lg); overflow: hidden;
+      border: 1px solid var(--line); box-shadow: var(--shadow-lg);
+    }
+    .hero-top {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--royal) 60%, var(--blue-mid) 100%);
+      color: #fff; padding: 48px 28px 42px; text-align: center;
+    }
+    .eyebrow {
+      display: inline-block; background: rgba(245, 183, 0, 0.16);
+      border: 1px solid rgba(255, 209, 71, 0.55); color: var(--gold-bright);
+      font-size: 11.5px; font-weight: 800; letter-spacing: 0.9px; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 999px; margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 12px; font-size: clamp(28px, 4.4vw, 42px); line-height: 1.16; }
+    .hero-sub { margin: 0 auto 24px; max-width: 70ch; color: #dbeafe; font-size: 16px; }
+    .gold-banner {
+      background: linear-gradient(90deg, var(--gold-deep), var(--gold), var(--gold-bright));
+      color: var(--navy); text-align: center; padding: 14px 20px;
+      font-size: clamp(18px, 2.8vw, 23px); font-weight: 800;
+    }
+
+    /* Section Card */
+    .section-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      padding: 36px 28px; box-shadow: var(--shadow-sm);
+    }
+    .section-head { text-align: center; max-width: 76ch; margin: 0 auto 26px; }
+    .sec-kicker {
+      font-size: 11.5px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 1px; color: var(--blue-mid); margin-bottom: 6px;
+    }
+    .section-head h2 { margin: 0 0 8px; font-size: clamp(24px, 3.6vw, 34px); color: var(--navy); line-height: 1.2; }
+    .section-head.gold-title h2 { color: var(--gold-deep); }
+    .section-head p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+    /* Grids & Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+
+    .info-card {
+      background: var(--soft); border: 1px solid var(--line);
+      border-top: 5px solid var(--royal); border-radius: var(--radius-md);
+      padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
+      gap: 12px; box-shadow: var(--shadow-sm);
+    }
+    .info-card.gold-top { border-top-color: var(--gold); }
+    .info-card.blue-top { border-top-color: var(--blue-mid); }
+    .info-tag {
+      display: inline-block; background: var(--blue-tint); color: var(--royal);
+      border: 1px solid var(--blue-line); font-size: 11px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.6px; padding: 4px 10px;
+      border-radius: 999px; margin-bottom: 8px;
+    }
+    .info-card.gold-top .info-tag { background: var(--gold-soft); color: #854d0e; border-color: var(--gold); }
+    .info-card h3 { margin: 0 0 6px; font-size: 19px; color: var(--navy); }
+    .info-card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+    /* Form */
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 5px; }
+    input, select, textarea {
+      width: 100%; padding: 11px 13px; border: 1px solid #cbd5e1; border-radius: 10px;
+      font-family: inherit; font-size: 14px; color: var(--ink); background: #fff;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--blue-line); border-color: var(--royal);
+    }
+    .field { margin-bottom: 14px; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+    th, td { text-align: left; padding: 13px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--soft); color: var(--navy); font-weight: 700; }
+    td { color: #334155; }
+
+    /* Safety Notice */
+    .safety-box {
+      background: var(--gold-soft); border: 1px solid var(--gold);
+      border-left: 5px solid var(--royal); border-radius: var(--radius-md);
+      padding: 20px 22px; color: var(--navy); font-size: 14.5px;
+    }
+
+    /* FAQs */
+    details {
+      border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 15px 18px; margin-bottom: 10px; background: var(--white);
+    }
+    details[open] { border-color: var(--royal); }
+    summary {
+      font-weight: 700; color: var(--navy); cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between; align-items: center; font-size: 15px;
+    }
+    summary::after { content: "+"; font-size: 20px; font-weight: 800; color: var(--royal); }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 10px 0 0; color: var(--muted); font-size: 14.5px; }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy); color: #cbd5e1; border-top: 4px solid var(--gold);
+      margin-top: 40px; padding: 40px 18px 26px;
+    }
+    .footer-grid {
+      max-width: 1120px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 24px;
+    }
+    @media (max-width: 840px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+    .site-footer h4 { margin: 0 0 10px; color: #fff; font-size: 13.5px; text-transform: uppercase; letter-spacing: 0.7px; }
+    .site-footer a { display: block; color: #cbd5e1; text-decoration: none; font-size: 13.5px; margin-bottom: 7px; }
+    .site-footer a:hover { color: var(--gold); }
+    .footer-bottom {
+      max-width: 1120px; margin: 26px auto 0; padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 12.5px; color: #94a3b8;
+    }
+    .top-fab {
+      position: fixed; right: 18px; bottom: 18px; background: var(--navy); color: var(--gold);
+      border: 1.5px solid var(--gold); border-radius: 999px; padding: 10px 15px;
+      font-size: 12.5px; font-weight: 800; cursor: pointer; display: none; z-index: 55;
+    }
+    .top-fab.show { display: inline-block; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="hdr">
-      <a class="brand" href="index.html"><img src="logo.png" alt="Logo" /><div><strong>Kanha Yujalash Pvt. Ltd.</strong><span>UDYAM-CG-15-0041488</span></div></a>
-      <nav>
-        <a href="index.html">Home</a><a href="about.html">About</a><a href="team.html">Team</a>
-        <a href="products.html">Products</a><a href="careers.html">Careers</a><a class="active" href="contact.html">Contact Us</a>
+  <header class="site-header">
+    <div class="hdr-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="Kanha Yujalash Logo" />
+        <span>
+          <span class="brand-name">Kanha Yujalash Pvt. Ltd.</span>
+          <span class="brand-sub">UDYAM-CG-15-0041488 &bull; Chhattisgarh</span>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="team.html">Team</a>
+        <a href="products.html">Products</a>
+        <a href="careers.html">Careers</a>
+        <a class="active" href="contact.html">Contact Us</a>
         <a class="btn-gold" href="https://kanhakredit.com/" rel="noopener">Customer App</a>
       </nav>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileDrawer">Menu &#9776;</button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Leadership Team</a>
+      <a href="products.html">Products &amp; Services</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="https://kanhakredit.com/" rel="noopener">Kanha Kredit - Customer App &rarr;</a>
     </div>
   </header>
-  <main class="wrap">
-    <section class="hero"><h1 style="margin:0 0 8px;">Contact Us</h1><p style="margin:0;color:#dbeafe;">Shop No. 01, Ward No. 16, Dongargarh, Rajnandgaon, CG 491445 &bull; 8109010056 &bull; kanhayujalash@gmail.com</p></section>
-    <section class="card">
-      <form id="f">
-        <label for="n">Name</label><input id="n" required />
-        <label for="m">Message</label><textarea id="m" rows="4" required></textarea>
-        <div style="margin-top:14px;"><button class="btn-gold" type="submit">Compose Email &rarr;</button></div>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="band hero-shell">
+      <div class="hero-top">
+        <span class="eyebrow">Official Support &amp; Corporate Desk</span>
+        <h1>Contact Us</h1>
+        <p class="hero-sub">
+          Have a question about our LSP/DSA Online App (<strong>kanhakredit.com</strong>),
+          Chhattisgarh Microfinance BC (JLG Loans), partnerships, or careers? Connect directly with
+          our verified corporate desk.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+          <a class="btn-gold" href="tel:+918109010056">Call +91 81090 10056</a>
+          <a class="btn-white-outline" href="#inquiry-form">Send Message</a>
+        </div>
+      </div>
+      <div class="gold-banner">Direct &bull; Verified &bull; Responsive Support</div>
+    </section>
+
+    <!-- Contact Channels -->
+    <section class="band section-card">
+      <div class="section-head">
+        <div class="sec-kicker">Reach Out Directly</div>
+        <h2>Official Contact Channels</h2>
+        <p>Use only our verified phone number, email address, and registered office hub.</p>
+      </div>
+      <div class="grid-3">
+        <article class="info-card">
+          <div>
+            <span class="info-tag">Helpline</span>
+            <h3>Phone Support</h3>
+            <p>For general inquiries, JLG field coordination, and application assistance.</p>
+            <p style="margin-top:8px;font-size:18px;font-weight:800;color:var(--navy);">+91 81090 10056</p>
+          </div>
+          <a class="btn-blue" href="tel:+918109010056">Call Now &rarr;</a>
+        </article>
+
+        <article class="info-card gold-top">
+          <div>
+            <span class="info-tag">Email Desk</span>
+            <h3>Official Email</h3>
+            <p>For customer queries, lender partnerships, resumes, and formal grievances.</p>
+            <p style="margin-top:8px;font-size:15.5px;font-weight:800;color:var(--navy);word-break:break-word;">kanhayujalash@gmail.com</p>
+          </div>
+          <a class="btn-gold" href="mailto:kanhayujalash@gmail.com">Write Email &rarr;</a>
+        </article>
+
+        <article class="info-card blue-top">
+          <div>
+            <span class="info-tag">Head Hub</span>
+            <h3>Registered Office</h3>
+            <p>Shop No. 01, Ward No. 16, Dongargarh, District Rajnandgaon, Chhattisgarh 491445</p>
+            <p style="margin-top:8px;font-size:13px;font-weight:700;color:var(--royal);">UDYAM-CG-15-0041488</p>
+          </div>
+          <a class="btn-outline" href="https://kanhakredit.com/" rel="noopener">Open Customer App &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Inquiry Form -->
+    <section class="band section-card" id="inquiry-form">
+      <div class="section-head gold-title">
+        <div class="sec-kicker">Message Us</div>
+        <h2>Send an Inquiry</h2>
+        <p>Select your topic below to open a pre-filled email directly to our corporate desk.</p>
+      </div>
+      <form id="contactForm" style="max-width:760px;margin:0 auto;">
+        <div class="form-grid">
+          <div class="field">
+            <label for="cName">Full Name</label>
+            <input id="cName" type="text" placeholder="Enter your name" required />
+          </div>
+          <div class="field">
+            <label for="cPhone">Mobile Number</label>
+            <input id="cPhone" type="tel" placeholder="10-digit mobile number" required />
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cTopic">Inquiry Topic</label>
+            <select id="cTopic">
+              <option value="Online Loan Inquiry (kanhakredit.com)">Online Loan Inquiry (kanhakredit.com)</option>
+              <option value="Microfinance BC / JLG Group Loan">Microfinance BC / JLG Group Loan</option>
+              <option value="Lender / DSA Partnership">Lender / DSA Partnership</option>
+              <option value="Customer Support / Status Check">Customer Support / Status Check</option>
+              <option value="Grievance / Compliance Feedback">Grievance / Compliance Feedback</option>
+              <option value="Careers / General Question">Careers / General Question</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cCity">Village / City &amp; District</label>
+            <input id="cCity" type="text" placeholder="e.g. Dongargarh, Rajnandgaon" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="cMsg">Your Message</label>
+          <textarea id="cMsg" rows="4" placeholder="Write your question or feedback clearly..." required></textarea>
+        </div>
+        <div style="text-align:center;margin-top:10px;">
+          <button class="btn-gold" type="submit">Compose Official Email &rarr;</button>
+        </div>
       </form>
     </section>
+
+    <!-- Grievance Redressal Matrix -->
+    <section class="band section-card" id="grievance">
+      <div class="section-head">
+        <div class="sec-kicker">Escalation Support</div>
+        <h2>Grievance Redressal Matrix</h2>
+        <p>If you are not satisfied with initial support, please escalate cleanly through the channels below.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Desk / Authority</th>
+              <th>Contact Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Level 1</strong></td>
+              <td>Customer Support &amp; Field Desk</td>
+              <td>Phone: <strong>+91 81090 10056</strong><br />Email: <strong>kanhayujalash@gmail.com</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Level 2</strong></td>
+              <td>Admin &amp; Compliance Head<br /><span style="font-size:13px;color:var(--muted);">Shubham Yadav</span></td>
+              <td>Email Subject: <em>&ldquo;Escalation - Grievance&rdquo;</em> to <strong>kanhayujalash@gmail.com</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Office Hours</strong></td>
+              <td>Standard Corporate Desk</td>
+              <td>Monday to Saturday &bull; 10:00 AM &ndash; 6:00 PM IST (Closed Sundays &amp; Public Holidays)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Safety Alert -->
+    <section class="band safety-box">
+      <strong>Fraud Alert &amp; Official Verification:</strong> Kanha Yujalash Private Limited operates
+      only via <strong>kanhayujalash.in</strong>, <strong>kanhakredit.com</strong>, email
+      <strong>kanhayujalash@gmail.com</strong>, and helpline <strong>+91 81090 10056</strong>.
+      Never share OTPs, UPI PINs, or passwords with anyone, and never pay unofficial charges to
+      personal accounts.
+    </section>
+
+    <!-- FAQs -->
+    <section class="band section-card">
+      <div class="section-head">
+        <div class="sec-kicker">Quick Answers</div>
+        <h2>Contact FAQs</h2>
+      </div>
+      <details>
+        <summary>How fast does the corporate desk respond to emails?</summary>
+        <p>We generally aim to respond to customer and partner emails within 1 to 2 working days.</p>
+      </details>
+      <details>
+        <summary>Can I apply for a loan directly from this Contact page?</summary>
+        <p>
+          For online loan inquiries, please use our dedicated Customer App portal at
+          <strong>https://kanhakredit.com/</strong>.
+        </p>
+      </details>
+      <details>
+        <summary>Where is the physical office located?</summary>
+        <p>Shop No. 01, Ward No. 16, Dongargarh, District Rajnandgaon, Chhattisgarh 491445.</p>
+      </details>
+    </section>
   </main>
-  <footer>&copy; 2026 Kanha Yujalash Private Limited &bull; <a href="https://kanhakredit.com/">kanhakredit.com</a></footer>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="Logo" style="width:54px;background:#fff;border-radius:10px;padding:4px;margin-bottom:10px;" />
+        <div style="color:#fff;font-weight:800;font-size:15px;">Kanha Yujalash Private Limited</div>
+        <div style="font-size:12.5px;margin-top:4px;">UDYAM-CG-15-0041488</div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="team.html">Leadership Team</a>
+        <a href="products.html">Products &amp; Services</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h4>Customer Portal</h4>
+        <a href="https://kanhakredit.com/" rel="noopener">Kanha Kredit - Customer App</a>
+      </div>
+      <div>
+        <h4>Corporate Office</h4>
+        <a href="tel:+918109010056">Phone: +91 81090 10056</a>
+        <a href="mailto:kanhayujalash@gmail.com">kanhayujalash@gmail.com</a>
+        <span style="display:block;font-size:12.5px;color:#94a3b8;">Shop No. 01, Ward No. 16, Dongargarh, CG 491445</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Kanha Yujalash Private Limited. All rights reserved.</span>
+      <span>kanhayujalash.in &bull; kanhakredit.com</span>
+    </div>
+  </footer>
+
+  <button class="top-fab" id="topFab" type="button" aria-label="Back to top">&uarr; Top</button>
+
   <script>
-    document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();location.href=`mailto:kanhayujalash@gmail.com?subject=${encodeURIComponent("Inquiry - "+document.getElementById("n").value)}&body=${encodeURIComponent(document.getElementById("m").value)}`;});
+    (function () {
+      const toggle = document.getElementById("menuToggle");
+      const drawer = document.getElementById("mobileDrawer");
+      const fab = document.getElementById("topFab");
+      const form = document.getElementById("contactForm");
+
+      if (toggle && drawer) {
+        toggle.addEventListener("click", function () {
+          const isOpen = drawer.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+
+      window.addEventListener("scroll", function () {
+        if (fab) fab.classList.toggle("show", window.scrollY > 400);
+      });
+
+      if (fab) {
+        fab.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      if (form) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const name = document.getElementById("cName").value.trim();
+          const phone = document.getElementById("cPhone").value.trim();
+          const topic = document.getElementById("cTopic").value;
+          const city = document.getElementById("cCity").value.trim();
+          const msg = document.getElementById("cMsg").value.trim();
+          const subject = encodeURIComponent(topic + " - " + name);
+          const body = encodeURIComponent(
+            "Name: " + name + "\n" +
+            "Mobile: " + phone + "\n" +
+            "Topic: " + topic + "\n" +
+            "Location: " + (city || "N/A") + "\n\n" +
+            "Message:\n" + msg
+          );
+          window.location.href = "mailto:kanhayujalash@gmail.com?subject=" + subject + "&body=" + body;
+        });
+      }
+    })();
   </script>
 </body>
 </html>
